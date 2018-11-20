@@ -16,3 +16,20 @@ The radio telescope configuration is set at the beginning of the main() function
 <code> RadioLensfit.x \<filename u-coord\> \<filename v-coord\> \<flux-cut\>  \<shear1\> \<shear2\>  </code>
 
 The number of galaxies is dependent on the flux prior and flux-cut.
+
+**Output**
+
+The code produces a file, called _ellipticities\<n\>.txt_, for each MPI task (n=0,1,...N) where each row contains the following galaxy data:
+
+- flux [muJy]
+- scalelength [arcsec]
+- e1 (original)
+- m_e1 (measured) 
+- err1 (e1 measure error) 
+- e2 (original) 
+- m_e2 (measured)
+- err2 (e2 measure error)
+- 1D likelihood variance
+- SNR
+- l (source coordinates with respect to the phase centre) 
+- m
